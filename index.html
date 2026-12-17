@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>M&amp;M Arcade Hub</title>
+  <meta name="description" content="M&amp;M Arcade Hub: arcade gaming, EA Sports FC tournaments and gamer memberships in Sasolburg.">
+
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="apple-touch-icon" href="logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><nav class="wrap">
+  <a class="brand" href="#top"><img src="images/logo.png" alt="" onerror="this.remove()">M&amp;M Arcade Hub</a>
+  <button id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+  <div id="links"><a href="#play">Play</a><a href="#membership">Membership</a><a href="#tournaments">Tournaments</a><a class="btn" href="#contact">Contact us</a></div>
+</nav></header>
+
+<main id="top">
+<section><div class="wrap two">
+  <div>
+    <p class="tag">Sasolburg’s gaming spot</p>
+    <h1>Play more. <span>Compete harder.</span></h1>
+    <p class="lead">Arcade gaming, tournaments and memberships for players who want their name on the board.</p>
+    <div class="row"><a class="btn" href="#membership">Become a member</a><a class="btn alt" href="#tournaments">See tournaments</a></div>
+  </div>
+  <figure class="ph">Add images/hero.jpg<img src="logo.png" alt="Players at M&amp;M Arcade Hub" onerror="this.remove()"></figure>
+</div></section>
+
+<section class="soft" id="play"><div class="wrap">
+  <h2>What happens at the Hub</h2>
+  <p>Come for a quick game, stay for the competition.</p>
+  <div class="grid">
+    <article class="card"><figure class="ph">Add images/gaming.jpg<img src="play.jpg" alt="Arcade gaming" loading="lazy" onerror="this.remove()"></figure><h3>Arcade gaming</h3><p>Walk in, pick your game and play with friends.</p></article>
+    <article class="card"><figure class="ph">Add images/tournaments.jpg<img src="tournaments.jpg" alt="A tournament match" loading="lazy" onerror="this.remove()"></figure><h3>Tournaments</h3><p>EA Sports FC competitions, solo or with a partner.</p></article>
+    <article class="card"><figure class="ph">Add images/events.jpg<img src="events.jpg" alt="An event at the Hub" loading="lazy" onerror="this.remove()"></figure><h3>Events</h3><p>Special days and promotions that bring the community together.</p></article>
+  </div>
+</div></section>
+
+<section id="membership"><div class="wrap two">
+  <div>
+    <h2>Gamer membership</h2>
+    <p class="lead">Get a card with your gamer name on it and up to R800 worth of games every month.</p>
+    <p>Members under 18 need a signed parent or guardian consent form.</p>
+    <p>
+      <a class="btn alt" href="M%26M%20Arcade%20Hub%20Adult%20Gamer%20Membership%20Agreement%20%281%29.pdf" download="M&amp;M Arcade Hub Adult Gamer Membership Agreement.pdf">Adult membership agreement</a>
+      <a class="btn alt" href="M%26M%20Arcade%20Hub%20%E2%80%93%20Parent%20Guardian%20Consent%20%26%20Membership%20Agreement%20%28Under%2018%29.pdf" download="M&amp;M Arcade Hub - Parent Guardian Consent &amp; Membership Agreement (Under 18).pdf">Under 18 consent &amp; membership agreement</a>
+    </p>
+  </div>
+  <div class="card price">
+    <p><strong>R300</strong> / month</p>
+    <ul><li>R40 worth of games per day</li><li>Play Monday to Friday</li><li>Skip the lines</li><li>Free entry to qualifying tournaments, with prizes to win</li></ul>
+    <a class="btn" href="#contact" data-pick="Membership">Join now</a>
+    <p class="note">Daily credit is for games only, has no cash value and does not carry over.</p>
+  </div>
+</div></section>
+
+<section class="soft" id="tournaments"><div class="wrap">
+  <h2>Tournaments</h2>
+  <p>Ask us about the next entry dates.</p>
+  <div class="grid">
+    <article class="card"><h3>The Duo Derby</h3><p>Our two-player team FC 26 tournament. Bring your best partner.</p></article>
+    <article class="card"><h3>Inter-High Championship</h3><p>EA Sports FC 26 esports competition for local high schools.</p></article>
+    <article class="card"><h3>Sponsor or partner</h3><p>Support local gamers and put your brand in front of the community.</p></article>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="two">
+  <div>
+    <h2>Talk to us</h2>
+    <p class="lead">Send a message on WhatsApp about memberships, tournaments or partnerships.</p>
+    <div id="contact-details"></div>
+    <p>Sasolburg, South Africa</p>
+  </div>
+  <form id="form">
+    <label>Your name<input id="name" required autocomplete="name"></label>
+    <label>Ask<select id="recipient" required></select></label>
+    <label>I’m asking about<select id="topic"><option>Membership</option><option>Tournaments</option><option>Events</option><option>Sponsorship</option></select></label>
+    <label>Message<textarea id="msg" rows="4" required></textarea></label>
+    <button class="btn">Send on WhatsApp</button>
+  </form>
+  </div>
+  <p class="social-link"><a class="btn alt" href="https://www.tiktok.com/@mm.arcade.hub" target="_blank" rel="noopener noreferrer">Follow M&amp;M Arcade Hub on TikTok</a></p>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <p><b>M&amp;M Arcade Hub</b> · Reg. 2024/384367/07 · A <i>Mahlasedi A Letsatsi</i> company</p>
+  <p>© <span id="year">2026</span> M&amp;M Arcade Hub. Your details are only used to reply to your enquiry.</p>
+</div></footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
